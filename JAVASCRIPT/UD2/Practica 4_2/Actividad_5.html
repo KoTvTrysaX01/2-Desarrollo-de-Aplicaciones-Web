@@ -4,21 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DWEC UD2 - Práctica 4_2 - Ejercicio 5</title>
 </head>
 
 <body>
     <script>
         document.addEventListener('mousedown', (e) => {
-            let par = document.getElementById("parrafo");
+            let par = document.getElementById("miH2");
             if (e.button === 0) {
-                par.textContent = "Left Mouse Button Clicked";
+                par.textContent = "Has pulsado con el botón izquierdo";
             } else if (e.button === 2) {
-                par.textContent = "Right Mouse Button Clicked";
+                par.textContent = "Has pulsado con el botón derecho";
             }
         });
     </script>
-    <p id="parrafo"></p>
+    <h2 style="text-align: center;" id="miH2"></h2>
 </body>
 
 </html>
