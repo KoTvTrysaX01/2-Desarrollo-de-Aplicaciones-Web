@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        document.addEventListener('mousedown', (e) => {
+            let par = document.getElementById("parrafo");
+            if (e.button === 0) {
+                par.textContent = "Left Mouse Button Clicked";
+            } else if (e.button === 2) {
+                par.textContent = "Right Mouse Button Clicked";
+            }
+        });
+    </script>
+    <p id="parrafo"></p>
+</body>
+
+</html>
