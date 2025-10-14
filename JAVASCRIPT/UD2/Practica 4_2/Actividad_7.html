@@ -22,20 +22,19 @@
     </style>
 </head>
 <body>
-    <script>
-        function flipCard(){
-            document.getElementById("carta").src="./assets/card_front.png"
-        }
-
-        function hideCard(){
-            document.getElementById("carta").src="./assets/card_back.png"
-        }
-    </script>
     <div class="container">
         <div id="cuadro">
-            <img id="carta" onmousedown="flipCard()" onmouseup="hideCard()" src="./assets/card_back.png" alt="card_back">
+            <img id="carta" onmousedown="flipCard(this)" onmouseup="hideCard(this)" src="./assets/card_back.png" alt="card_back">
         </div>
     </div>
-    
+    <script>
+        function flipCard(carta){
+            carta.src="./assets/card_front.png"
+        }
+
+        function hideCard(carta){
+            carta.src="./assets/card_back.png"
+        }
+    </script>
 </body>
 </html>

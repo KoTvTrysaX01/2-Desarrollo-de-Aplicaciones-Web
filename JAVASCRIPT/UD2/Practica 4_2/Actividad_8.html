@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DWEC UD2 - Práctica 4_2 - Ejercicio 8</title>
     <style>
-        .container{
+        .container {
             display: flex;
             justify-content: center;
         }
 
-        #cuadro{
+        #cuadro {
             display: flex;
             justify-content: center;
             align-items: center;
@@ -24,9 +24,16 @@
 </head>
 
 <body>
+    <div class="container">
+        <div id="cuadro">
+            <h2>Un cuadro de mensaje</h2><br>
+            <p id="coor"></p>
+            <p id="cod_ascii"></p>
+        </div>
+    </div>
     <script>
         document.addEventListener("click", (e) => {
-            document.getElementById("cuadro").style.backgroundColor = "#FFFF00";  
+            document.getElementById("cuadro").style.backgroundColor = "#FFFF00";
             document.getElementById("coor").textContent = `X: ${e.x}, Y: ${e.y}`;
         });
 
@@ -41,13 +48,6 @@
         })
 
     </script>
-    <div class="container">
-        <div id="cuadro">
-            <h2>Un cuadro de mensaje</h2><br>
-            <p id="coor"></p>
-            <p id="cod_ascii"></p>
-        </div>
-    </div>
 </body>
 
 </html>

@@ -6,12 +6,16 @@
     <title>DWEC UD2 - Práctica 4_2 - Ejercicio 9</title>
 </head>
 <body>
+    <h2 style="text-align: center;" id="miH2">Cambia el tamaño de la ventana</h2>
     <script>
+        // ¿Algunos navegadores no admiten 'window.screen.width & height'?
         window.addEventListener("resize", (e) =>{
-            let par = document.getElementById("parrafo");
-            par.textContent = `Ancho ${window.screen.width}px, Altura ${window.screen.height}px`; 
+            let par = document.getElementById("miH2");
+            //FireFox
+            //par.textContent = `Ancho ${window.screen.width}px, Altura ${window.screen.height}px`;
+            // Chrome & Edge
+            par.textContent = `Ancho ${window.innerWidth}px, Altura ${window.innerHeight}px`; 
         })
     </script>
-    <p id="parrafo"></p>
 </body>
 </html>

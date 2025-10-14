@@ -8,23 +8,23 @@
 </head>
 
 <body>
-    <p id="parrafo"></p>
+    <h2 style="text-align: center;" id="miH2"></h2>
     <script>
         document.addEventListener("keyup", function (e) {
             e.preventDefault();
-            let par = document.getElementById("parrafo");
+            let par = document.getElementById("miH2");
 
             if (e.shiftKey) {
-                par.textContent = `Shift + ${e.key}`;
+                par.textContent = `Has pulsado: Shift + ${e.key}`;
             }
             else if (e.ctrlKey) {
-                par.textContent = `Ctrl + ${e.key}`;
+                par.textContent = `Has pulsado: Ctrl + ${e.key}`;
             }
             else if (e.altKey) {
-                par.textContent = `Alt + ${e.key}`;
+                par.textContent = `Has pulsado: Alt + ${e.key}`;
             }
             else {
-                par.textContent = `${e.key}`;
+                par.textContent = `Has pulsado: ${e.key}`;
             }
         });
     </script>

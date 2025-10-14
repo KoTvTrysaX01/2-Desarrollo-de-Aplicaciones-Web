@@ -1,51 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DWEC UD2 - Práctica 4_2 - Ejercicio 3</title>
     <style>
-        .container{
+        .container {
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        .imagen{
+        .imagen {
             width: 300px;
             height: 200px;
 
         }
 
-        img{
+        img {
             height: 100%;
             width: 100%;
         }
 
-        p{
+        p {
             text-align: center;
             font-weight: bold;
         }
     </style>
 </head>
+
 <body>
+    <div class="container">
+        <div class="imagen"><img onmouseover="showURL(this, 'left', 'orange')" onmouseleave="hideURL()"
+                src="./assets/sun_rise.jpg" alt="sunrise"></div>
+        <div class="imagen"><img onmouseover="showURL(this, 'center', 'blue')" onmouseleave="hideURL()"
+                src="./assets/mid_day.jpg" alt="midday"></div>
+        <div class="imagen"><img onmouseover="showURL(this, 'right', 'red')" onmouseleave="hideURL()"
+                src="./assets/sun_set.jpg" alt="sunset"></div>
+    </div>
+    <p id="url"></p>
     <script>
-        function showURL(imagen, position, color){
-            let url_imagen = document.getElementById("url_imagen");
-            url_imagen.textContent = imagen.getAttribute("src");
-            url_imagen.style.textAlign = position;
-            url_imagen.style.color = color;
+        let url = document.getElementById("url");
+        function showURL(imagen, position, color) {
+            url.textContent = imagen.getAttribute("src");
+            url.style.textAlign = position;
+            url.style.color = color;
         }
-        function hideURL(){
-            let url_imagen = document.getElementById("url_imagen");
-            url_imagen.textContent = "";
+        function hideURL() {
+            url.textContent = "";
         }
     </script>
-    <div class="container">
-        <div class="imagen"><img onmouseover="showURL(this, 'left', 'orange')" onmouseleave="hideURL()" src="./assets/sun_rise.jpg" alt="sunrise"></div>
-        <div class="imagen"><img onmouseover="showURL(this, 'center', 'blue')" onmouseleave="hideURL()" src="./assets/mid_day.jpg" alt="midday"></div>
-        <div class="imagen"><img onmouseover="showURL(this, 'right', 'red')" onmouseleave="hideURL()" src="./assets/sun_set.jpg" alt="sunset"></div>
-    </div>
-    <p id="url_imagen"></p>
 </body>
+
 </html>
