@@ -100,8 +100,6 @@
             calcularDNI(letra, numero);
         }
 
-
-
         function calcularDNI(letra, numero) {
             let contador = 0;
             for (let i = 0; i <= 9999; i++) { 
@@ -112,13 +110,11 @@
                     while(dni.length < 5){
                         dni = "0" + dni;
                     }
- 
                     par.textContent += (`${dni} `);
                 }
             }
             document.getElementById("num_dnis").textContent = `El número de DNIs: ${contador}`;
         }
-
     </script>
 </body>
 
